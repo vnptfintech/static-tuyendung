@@ -226,3 +226,4 @@ node_modules
 scripts
 package*
 update_tuyendung/
+/backup/
